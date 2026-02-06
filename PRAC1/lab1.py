@@ -1,4 +1,4 @@
-FILE_NAME = "finance_data.txt"
+FILE_NAME = "finance_data.txt "
 
 
 def add_entry(entry_type):
